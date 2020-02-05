@@ -6,7 +6,7 @@ There's only the ISBN class to be used (and no perspective of more coming for no
 This class comes with simple ISBN handle and verification in Java. With it you can:
 * [Format the ISBN code, ignoring every non-meaningful character like letters (except 'x'), space and symbols. This let you with only the important part of ISBN.](https://github.com/Wojcikiewicz/isbn-validator/wiki/toNumeric)
 * [Verify if an code is a valid ISBN by its check digit.](https://github.com/Wojcikiewicz/isbn-validator/wiki/isValid)
-* Validate (throw an error) if it's not valid
+* [Validate (throw an error) if it's not valid.](https://github.com/Wojcikiewicz/isbn-validator/wiki/validate)
 
 It works both with ISBN-10 and ISBN-13
 
