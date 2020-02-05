@@ -14,4 +14,5 @@ It works both with ISBN-10 and ISBN-13
 
 ### 2. Use
 
-ISBN contains both the code to be edited or analized and the Jar to Use as a library in your code.
+ISBN contains both the code to be edited, studied or analyzed and the Jar to Use as a library in your code.
+Every method is static, so you don't need to instantiate an object, just need to call `ISBN.method(parameter)`.
