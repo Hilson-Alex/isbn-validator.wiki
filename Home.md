@@ -1,0 +1,17 @@
+# Welcome to the isbn-validator wiki!
+
+### 1. About
+
+There's only the ISBN class to be used (and no perspective of more coming for now).
+This class comes with simple ISBN handle and verification in Java. With it you can:
+* Format the ISBN code, ignoring every non-meaningful character like letters (except 'x'), space and symbols. This let you with only the important part of ISBN.
+* Verify if an code is a valid ISBN by its check digit.
+* Validate (throw an error) if it's not valid
+
+It works both with ISBN-10 and ISBN-13
+
+***
+
+### 2. Use
+
+ISBN contains both the code to be edited or analized and the Jar to Use as a library in your code.
