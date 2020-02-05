@@ -1,2 +1,2 @@
 1. _ISBN-10_: Old ISBN code pattern used from 1970 to 2007 with 10 digits (9 to the code and 1 check digit). The check digit can be any number from 0 to 9 and the X letter representing the number 10.
-1. _ISBN-13_: Pattern used since 2007 with 13 digits (12 to the code and 1 check digit). The check digit can be any number from 0 to 9.
+2. _ISBN-13_: Pattern used since 2007 with 13 digits (12 to the code and 1 check digit). The check digit can be any number from 0 to 9.
